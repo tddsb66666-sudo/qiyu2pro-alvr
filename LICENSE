@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2018-2019 polygraphene
+Copyright (c) 2020-2021 alvr-org
+Copyright (c) 2026 Qiyu2Pro ALVR contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+范围说明
+
+本许可仅覆盖本仓库中由本项目作者编写的部分：文档、构建脚本、
+tools 下侧载工具的源码与二进制。
+
+server/ 下的 SteamVR 驱动与 Dashboard 来自 ALVR（MIT），完整许可见
+server/licenses/ALVR.txt。
+
+client/alvr_client_qiyu2.apk 基于 ALVR 客户端修改，但内含爱奇艺
+Qiyu VR SDK 等**专有组件**，这些组件不受本 MIT 许可覆盖，
+版权归原厂商所有。详见 NOTICE.md。

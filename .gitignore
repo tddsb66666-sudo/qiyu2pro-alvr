@@ -1,0 +1,22 @@
+# 构建产物
+*.zip
+
+# 二进制不进仓库，走 Releases 附件
+server/
+client/
+tools/*.exe
+tools/*.apk
+
+# 密钥（绝不提交）
+*.keystore
+*.jks
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+__pycache__/

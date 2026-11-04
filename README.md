@@ -8,6 +8,16 @@
 
 ---
 
+## 下载
+
+**完整包在 [Releases](https://github.com/tddsb66666-sudo/qiyu2pro-alvr/releases) 页面** ——
+下载 `qiyu2pro-release-v1.0.zip`（约 73 MB），解压后即可看到下面的目录结构。
+
+> 本仓库只存放文档和源码。`server/`、`client/`、`tools/` 里的二进制体积过大
+> （单是 `avcodec-59.dll` 就有 79 MB），不适合放进 git，所以全部放在 Releases 附件里。
+
+---
+
 ## 包里有什么
 
 ```
